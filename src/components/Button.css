@@ -1,0 +1,19 @@
+/* Button.css (전체) */
+.Button {
+    background-color: var(--sub-bg); /* ✅ */
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.Button.POSITIVE {
+    background-color: #8069b0;
+    color: #fff;
+}
+.Button.NEGATIVE {
+    background-color: #b65c7a;
+    color: #fff;
+}

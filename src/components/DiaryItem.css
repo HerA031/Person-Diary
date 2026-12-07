@@ -1,0 +1,57 @@
+.DiaryItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.DiaryItem .img-section {
+    width: 120px;
+    min-width: 120px;
+    height: 80px;
+    flex-shrink: 0;
+    cursor: pointer;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.DiaryItem .img-section img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.img-section.bg-1 {
+    background-color: #d8e5d5;
+}
+
+.img-section.bg-2 {
+    background-color: #efd5e3;
+}
+
+.img-section.bg-3 {
+    background-color: #d8dff5;
+}
+
+.img-section.bg-4 {
+    background-color: #c7b6e6;
+}
+
+.img-section.bg-5 {
+    background-color: #e4d7f5;
+}
+.info-section{
+    flex: 1;
+    cursor: pointer;
+}
+.info-section .content{
+    font-size: 18px;
+}
+.info-section .created-date{
+    font-size: 25px;
+    font-weight: bold;
+}

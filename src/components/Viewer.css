@@ -1,0 +1,56 @@
+.Viewer>section {
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.Viewer>section h4 {
+    font-size: 22px;
+    padding: 10px 0
+}
+
+.emotion-img-wrapper {
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    align-content: center;
+    color: #413650;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.emotion-img-wrapper.img-1 {
+    background-color: #d8e5d5;
+}
+
+.emotion-img-wrapper.img-2 {
+    background-color: #efd5e3;
+}
+
+.emotion-img-wrapper.img-3 {
+    background-color: #d8dff5;
+}
+
+.emotion-img-wrapper.img-4 {
+    background-color: #c7b6e6;
+}
+
+.emotion-img-wrapper.img-5 {
+    background-color: #e4d7f5;
+}
+
+
+.content-wrapper {
+    background-color: var(--soft-bg);
+    padding: 20px;
+    font-size: 20px;
+    min-height: 100px;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.emotion-img-wrapper img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}

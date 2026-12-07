@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+
+body * {
+    font-family: 'Nanum Pen Script', cursive;
+}
+html,
+body {
+    margin: 0;
+    width: 100%
+}
+
+#root {
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: auto;
+    min-height: 100vh;
+    height: 100%;
+    box-shadow: rgba(105, 85, 145, 0.15) 0px 0px 29px 0px;
+    padding: 20px;
+}
+
+/* ✅ 1. 색을 변수로 모아두기 (라이트 모드 = 기본값) */
+:root {
+    --page-bg: #f7f5fa;   /* 화면 바깥 배경 */
+    --bg: #ffffff;        /* 가운데 앱 배경 */
+    --text: #413650;      /* 글자 */
+    --sub-bg: #e8e0f3;    /* 버튼·입력창·select 배경 */
+    --soft-bg: #f5f1fa;   /* 일기 본문 상자 */
+    --border: #e5ddee;    /* 구분선 */
+    --shadow: rgba(105, 85, 145, 0.15);
+}
+
+/* ✅ 2. html에 dark 클래스가 붙으면 같은 변수 이름에 어두운 값을 덮어쓰기 */
+:root.dark {
+    --page-bg: #17141d;
+    --bg: #211d2b;
+    --text: #ece5f5;
+    --sub-bg: #383044;
+    --soft-bg: #2c2638;
+    --border: #443a52;
+    --shadow: rgba(0, 0, 0, 0.4);
+    color-scheme: dark; /* ✅ 날짜 입력창 달력 아이콘·스크롤바도 어둡게 */
+}
